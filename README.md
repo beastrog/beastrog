@@ -10,7 +10,7 @@
   <a href="https://beastrog.github.io/aethens/">Docs</a>
 </p>
 
-I'm a B.Tech Computer Science student at **VIT-AP University** (2024–2028). I work on evaluation and benchmarking infrastructure for AI systems, and I build tools that make those evaluations trustworthy.
+I'm a chill Computer Science student and a remote SDE. I work on evaluation and benchmarking infrastructure for AI systems, and I build tools that make those evaluations trustworthy.
 
 ## What I'm building
 
