@@ -1,86 +1,50 @@
-<p align="center">
-  <img src="assets/header.png" alt="Aniruddha Dey, Computer Science undergrad at VIT-AP University, 2024–2028" width="100%" />
-</p>
+<a href="https://github.com/beastrog">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg" />
+    <img src="assets/header-dark.svg" alt="Aniruddha Dey: cs student, remote sde, makes ai evals harder to cheat" width="100%" />
+  </picture>
+</a>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/aniruddha-dey-887b26312/">LinkedIn</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/beastrog/aethens">Aethens</a>
-  &nbsp;·&nbsp;
-  <a href="https://beastrog.github.io/aethens/">Docs</a>
-</p>
+hey, i'm ani. i spend most days building eval and benchmarking infra for ai models, and the rest making sure those evals can't be gamed.
 
-I'm a chill Computer Science student and a remote SDE. I work on evaluation and benchmarking infrastructure for AI systems, and I build tools that make those evaluations trustworthy.
+<a href="https://github.com/beastrog/aethens">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/aethens-card-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/aethens-card-light.svg" />
+    <img src="assets/aethens-card-dark.svg" alt="Aethens: catches broken, flaky and gameable verifiers in AI evals and RL environments. Open the repo." width="100%" />
+  </picture>
+</a>
 
-## What I'm building
+<sub>[repo](https://github.com/beastrog/aethens) &nbsp;·&nbsp; [docs](https://beastrog.github.io/aethens/) &nbsp;·&nbsp; [linkedin](https://www.linkedin.com/in/aniruddha-dey-887b26312/)</sub>
 
-<p align="center">
-  <a href="https://github.com/beastrog/aethens">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=beastrog&repo=aethens&bg_color=090a0c&title_color=d7b56d&text_color=f3efe6&icon_color=d7b56d&hide_border=true" alt="Aethens: find broken, flaky, and gameable verifiers in AI evals and RL environments" />
-  </a>
-</p>
+**also tinkering with**
 
-[Aethens](https://github.com/beastrog/aethens) is an open-source Python CLI and GitHub Action that audits the verifiers of RL environments and code-task benchmarks by running them in a Docker sandbox. Every finding comes with evidence and a one-line repro command.
+- [warm transfer](https://github.com/beastrog/warm-transfer) — low-latency webrtc call handoffs, with live transcripts
+- [hungryaf](https://github.com/beastrog/hungryaf-express-eats) — realtime campus food delivery
+- layarc — describe a product in plain english, get an architecture plan *(private, cooking)*
 
-[Repository](https://github.com/beastrog/aethens) · [Documentation](https://beastrog.github.io/aethens/) · Apache-2.0
+<details>
+<summary><sub>the boring-but-useful bits</sub></summary>
+<br />
 
-**Also in progress**
+**work**
+- software engineer (contract), shipd by datacurve · 2025–now · eval & benchmark infra
+- software engineer (contract), afterquery experts · 2025–now · eval datasets & environments
+- sde intern, exzellent (germany, remote) · 2024 · node.js + mongodb apis
+- full stack dev, daylily ai · 2024 · saas modules, shopify integrations
 
-- **Layarc** — An AI architecture intelligence SaaS that turns natural-language product descriptions into structured, production-ready software architecture plans through a three-stage chained LLM pipeline. Next.js 14, Groq, Supabase, Clerk, Stripe. *(2026–present)*
-- **[Warm Transfer](https://github.com/beastrog/warm-transfer)** — A low-latency WebRTC platform for warm agent-to-agent call transfers, with SIP-based international routing, live transcription, and session summarization. Python, TypeScript, Twilio, LiveKit, Groq. *(2024–present)*
-- **[HungryAF](https://github.com/beastrog/hungryaf-express-eats)** — An event-driven campus delivery platform with real-time order management, role-based authorization, and PostgreSQL row-level security. TypeScript, Next.js, Supabase. *(2024)*
+**bits and bobs**
+- hrt explore program, 2025 · sig discovery program, 2025
+- codesignal 500+ / 600, 2025 · sbi ideathon finalist, 2025
 
-## Stack
+**usually reaching for**
+`python` `typescript` `c++` `rust` `go` `pytorch` `next.js` `fastapi` `docker` `postgres` `linux`
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,ts,cpp,rust,js,java,go,pytorch,tensorflow,react,nextjs,nodejs,fastapi,docker,aws,postgres,supabase,mongodb,redis,linux,git&theme=dark&perline=7" alt="Python, TypeScript, C++, Rust, JavaScript, Java, Go, PyTorch, TensorFlow, React, Next.js, Node.js, FastAPI, Docker, AWS, PostgreSQL, Supabase, MongoDB, Redis, Linux, Git" />
-</p>
+</details>
 
-Languages I use most: Python, TypeScript, C++, Rust, JavaScript, Java, Go, and SQL. On the ML and systems side: PyTorch, TensorFlow, scikit-learn, Next.js, React, FastAPI, Node.js, Docker, AWS, PostgreSQL, Supabase, MongoDB, Redis, and Linux.
-
-## Experience
-
-**Software Engineer (Contract)** — Shipd by Datacurve · Remote · 2025–present  
-Building evaluation and benchmarking infrastructure for AI model development, across projects spanning Python evaluation, benchmark design, long-horizon agentic systems, and large-scale data work.
-
-**Software Engineer (Contract)** — AfterQuery Experts · Remote · 2025–present  
-Designing evaluation datasets and environments for AI training pipelines, with correctness checks, edge-case coverage, and reproducibility under multi-stage review.
-
-**SDE Intern** — Exzellent · Remote, Germany · 2024  
-Shipped production REST APIs on Node.js and MongoDB, with Docker, AWS EC2, authentication, rate-limiting, and observability.
-
-**Full Stack Developer** — Daylily AI · Remote · 2024  
-Built production SaaS modules with third-party API integrations (Shopify), and contributed to QA workflows and release pipelines.
-
-## Education
-
-**VIT-AP University** — B.Tech, Computer Science Engineering · 2024–2028  
-Coursework in data structures and algorithms, operating systems, computer networks, computer architecture, and probability & statistics.
-
-## Programmes and results
-
-- HRT Explore Program, 2025
-- Susquehanna (SIG) Discovery Program, 2025
-- CodeSignal: 500+ / 600, 2025
-- SBI Ideathon — Finalist, 2025
-
-## GitHub
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=beastrog&show_icons=true&theme=transparent&bg_color=090a0c&title_color=d7b56d&text_color=f3efe6&icon_color=d7b56d&ring_color=d7b56d&hide_border=true&hide_rank=true&hide=contribs" alt="GitHub stats for beastrog" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=beastrog&layout=compact&bg_color=090a0c&title_color=d7b56d&text_color=f3efe6&hide_border=true" alt="Top languages for beastrog" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=beastrog&background=090a0c&ring=d7b56d&fire=d7b56d&currStreakNum=f3efe6&sideNums=f3efe6&currStreakLabel=d7b56d&sideLabels=a9a396&dates=a9a396&hide_border=true&stroke=d7b56d" alt="GitHub streak for beastrog" />
-</p>
-
-## Connect
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/aniruddha-dey-887b26312/">LinkedIn</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/beastrog">GitHub</a>
-  &nbsp;·&nbsp;
-  <a href="https://beastrog.github.io/aethens/">Aethens</a>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg" />
+  <img src="assets/footer-dark.svg" alt="thanks for stopping by" width="100%" />
+</picture>
