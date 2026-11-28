@@ -18,6 +18,8 @@ hey, i'm ani. i spend most days building eval and benchmarking infra for ai mode
 
 <sub>[repo](https://github.com/beastrog/aethens) &nbsp;·&nbsp; [docs](https://beastrog.github.io/aethens/) &nbsp;·&nbsp; [linkedin](https://www.linkedin.com/in/aniruddha-dey-887b26312/)</sub>
 
+<img src="https://komarev.com/ghpvc/?username=beastrog&label=profile%20views&style=flat-square&color=555555" alt="profile views" />
+
 **also tinkering with**
 
 - [warm transfer](https://github.com/beastrog/warm-transfer) — low-latency webrtc call handoffs, with live transcripts
